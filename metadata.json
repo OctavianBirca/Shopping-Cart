@@ -1,0 +1,7 @@
+{
+  "name": "Shopping List Optimizer",
+  "description": "An application to manage food products, track price trends across different stores, and generate optimized shopping lists to save money.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

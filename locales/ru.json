@@ -1,0 +1,249 @@
+
+{
+  "header": {
+    "title": "Оптимизатор покупок",
+    "searchPlaceholder": "Поиск продуктов...",
+    "searchRecipesPlaceholder": "Поиск рецептов по названию или ингредиенту..."
+  },
+  "nav": {
+    "products": "Продукты",
+    "stores": "Магазины",
+    "recipes": "Рецепты",
+    "list": "Список",
+    "suggest": "Предложить"
+  },
+  "product": {
+    "inList": "В списке",
+    "addToList": "Добавить в список",
+    "addPrice": "Добавить цену",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "noBarcode": "Без штрих-кода",
+    "priceHistory": "История цен",
+    "unknownStore": "Неизвестный магазин",
+    "noDataForChart": "Недостаточно данных для графика изменения цен.",
+    "noProducts": "Продукты еще не добавлены. Нажмите кнопку '+', чтобы добавить!",
+    "itemCount": "Товаров: {count}",
+    "noProductsInCategory": "В этой категории пока нет продуктов.",
+    "cheapest": "Самый дешевый",
+    "noPriceAvailable": "Нет цены",
+    "variants": "Варианты",
+    "noPriceDataForVariant": "Для этого варианта пока нет данных о цене.",
+    "unit_pc": "шт",
+    "atStore": "{storeName}"
+  },
+  "store": {
+    "noStores": "Магазины еще не добавлены.",
+    "defaultStoresNote": "Примечание: магазины по умолчанию добавляются без логотипов."
+  },
+  "recipe": {
+    "ingredients": "ингредиенты",
+    "viewInstructions": "Посмотреть инструкцию",
+    "cookThis": "Приготовить",
+    "noRecipes": "Рецепты еще не добавлены. Нажмите кнопку '+', чтобы добавить!",
+    "noResults": "Не найдено рецептов, соответствующих вашему поиску."
+  },
+  "list": {
+    "title": "Мой список покупок",
+    "empty": "Ваш список покупок пуст. Добавьте продукты из вкладки 'Продукты' или приготовьте рецепт.",
+    "quantityNeeded": "Нужно",
+    "breakdownTitle": "Детали",
+    "estimatedTotal": "Примерная стоимость"
+  },
+  "suggest": {
+    "button": "Оптимизировать мои покупки!",
+    "thinking": "Думаю...",
+    "analyzing": "Анализ цен...",
+    "planTitle": "План покупок",
+    "totalCost": "Общая ориентировочная стоимость:",
+    "storeTotal": "Итого по магазину:",
+    "error": {
+      "emptyList": "Ваш список покупок пуст.",
+      "generic": "Не удалось получить предложения. Пожалуйста, попробуйте еще раз."
+    }
+  },
+  "alert": {
+    "recipeAdded": "Ингредиенты для '{recipeName}' добавлены в ваш список покупок!",
+    "barcodeNotFound": "Не удалось прочитать штрих-код с изображения.",
+    "barcodeError": "Произошла ошибка при сканировании штрих-кода.",
+    "recipeFormError": "Пожалуйста, укажите название рецепта и добавьте хотя бы один ингредиент.",
+    "productFormError": "Пожалуйста, укажите название продукта, категорию и убедитесь, что вес всех вариантов больше 0.",
+    "confirmDeleteProduct": "Вы уверены, что хотите удалить '{productName}'? Он также будет удален из всех рецептов и вашего списка покупок.",
+    "confirmDeleteCategory": "Вы уверены, что хотите удалить категорию '{categoryName}'? Это приведет к удалению всех {count} продуктов в ней."
+  },
+  "common": {
+    "cancel": "Отмена",
+    "save": "Сохранить",
+    "saveChanges": "Сохранить изменения",
+    "add": "Добавить",
+    "ok": "ОК",
+    "close": "Закрыть",
+    "edit": "Изменить",
+    "delete": "Удалить",
+    "remove": "Убрать",
+    "settings": "Настройки"
+  },
+  "storeModal": {
+    "title": {
+      "add": "Добавить новый магазин",
+      "edit": "Изменить магазин"
+    },
+    "namePlaceholder": "Название магазина",
+    "noLogo": "Нет логотипа",
+    "addLogo": "Добавить логотип",
+    "changeLogo": "Изменить логотип"
+  },
+  "productModal": {
+    "title": {
+      "add": "Добавить новый продукт",
+      "edit": "Изменить продукт"
+    },
+    "namePlaceholder": "Название продукта",
+    "categoryPlaceholder": "-- Выберите категорию --",
+    "barcodePlaceholder": "Штрих-код (необязательно)",
+    "takePhoto": "Сделать фото",
+    "changePhoto": "Изменить фото",
+    "variantsTitle": "Варианты / Размеры",
+    "addVariant": "+ Добавить вариант",
+    "weightPlaceholder": "Вес / Объем"
+  },
+  "priceModal": {
+    "title": "Добавить цену для {productName}",
+    "pricePlaceholder": "Цена",
+    "noStoresTitle": "Магазины не найдены",
+    "noStoresBody": "Сначала вам нужно добавить магазин, прежде чем вы сможете добавить цену."
+  },
+  "productDetailModal": {
+    "title": "Детали продукта"
+  },
+  "recipeModal": {
+    "title": {
+      "add": "Добавить новый рецепт",
+      "edit": "Изменить рецепт"
+    },
+    "namePlaceholder": "Название рецепта",
+    "linkPlaceholder": "Ссылка на инструкцию (необязательно)",
+    "notesPlaceholder": "Заметки (необязательно)",
+    "ingredientsTitle": "Ингредиенты",
+    "addIngredientPlaceholder": "-- Добавить ингредиент --",
+    "allProductsAdded": "Все доступные продукты были добавлены.",
+    "noProducts": "Сначала добавьте несколько продуктов, чтобы создать рецепт.",
+    "addPhoto": "Добавить фото",
+    "changePhoto": "Изменить фото",
+    "noImage": "Нет изображения"
+  },
+  "settingsModal": {
+    "title": "Настройки",
+    "language": "Язык",
+    "currency": "Валюта"
+  },
+  "categoryModal": {
+    "title": {
+      "add": "Добавить категорию",
+      "edit": "Настройки категории"
+    },
+    "nameLabel": "Название категории",
+    "colorLabel": "Цвет категории",
+    "iconLabel": "Иконка",
+    "deleteButton": "Удалить категорию"
+  },
+  "category": {
+    "fruits": "Фрукты",
+    "vegetables": "Овощи",
+    "meat": "Мясо и птица",
+    "dairy": "Молочные продукты и яйца",
+    "frozen": "Замороженные продукты",
+    "bakery": "Выпечка и хлеб",
+    "pantry": "Бакалея",
+    "drinks": "Напитки",
+    "other": "Другое",
+    "add_new": "Добавить"
+  },
+  "defaultProducts": [
+    { "id": "apples", "name": "Яблоки", "categoryId": "fruits", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 2.49, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.45, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.39, "date": "2024-05-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 2.29, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "bananas", "name": "Бананы", "categoryId": "fruits", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 1.59, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.65, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.45, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.49, "date": "2024-06-26T10:00:00.000Z" }, { "price": 1.52, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "carrots", "name": "Морковь", "categoryId": "vegetables", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-leclerc", "history": [{ "price": 1.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.15, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.95, "date": "2024-06-26T10:00:00.000Z" }, { "price": 0.99, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "chicken-breast", "name": "Куриная грудка", "categoryId": "meat", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 5.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 5.40, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-auchan", "history": [{ "price": 5.25, "date": "2024-07-26T10:00:00.000Z" }, { "price": 5.30, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 4.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.95, "date": "2024-06-26T10:00:00.000Z" }, { "price": 4.89, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "ground-beef", "name": "Говяжий фарш", "categoryId": "meat", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 4.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.75, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-leclerc", "history": [{ "price": 4.65, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.60, "date": "2024-06-26T10:00:00.000Z" }, { "price": 4.50, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "pork-chops", "name": "Свиные отбивные", "categoryId": "meat", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 4.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.10, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 3.95, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.99, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "bacon", "name": "Бекон", "categoryId": "meat", "variants": [{ "id": "200g", "weight": 200, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 2.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.95, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-monoprix", "history": [{ "price": 3.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.45, "date": "2024-06-26T10:00:00.000Z" }, { "price": 3.39, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "salmon-fillet", "name": "Филе лосося", "categoryId": "meat", "variants": [{ "id": "250g", "weight": 250, "unit": "g", "prices": [{ "storeId": "store-superu", "history": [{ "price": 6.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 6.25, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-picard", "history": [{ "price": 6.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 6.70, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "shrimp", "name": "Креветки", "categoryId": "meat", "variants": [{ "id": "200g", "weight": 200, "unit": "g", "prices": [{ "storeId": "store-casino", "history": [{ "price": 4.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.60, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-picard", "history": [{ "price": 4.25, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.15, "date": "2024-06-26T10:00:00.000Z" }, { "price": 4.05, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "milk", "name": "Молоко", "categoryId": "dairy", "variants": [{ "id": "1l", "weight": 1, "unit": "l", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.08, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.95, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.92, "date": "2024-06-26T10:00:00.000Z" }, { "price": 0.89, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "eggs", "name": "Яйца", "categoryId": "dairy", "variants": [{ "id": "12pcs", "weight": 12, "unit": "pcs", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 2.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.75, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-leclerc", "history": [{ "price": 2.65, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.60, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "cheddar-cheese", "name": "Сыр Чеддер", "categoryId": "dairy", "variants": [{ "id": "250g", "weight": 250, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 3.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.15, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-monoprix", "history": [{ "price": 3.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.40, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "parmesan-cheese", "name": "Сыр Пармезан", "categoryId": "dairy", "variants": [{ "id": "100g", "weight": 100, "unit": "g", "prices": [{ "storeId": "store-intermarche", "history": [{ "price": 2.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.45, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-casino", "history": [{ "price": 2.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.70, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.65, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "yogurt", "name": "Йогурт", "categoryId": "dairy", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.45, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.30, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.25, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "heavy-cream", "name": "Сливки для взбивания", "categoryId": "dairy", "variants": [{ "id": "250ml", "weight": 250, "unit": "ml", "prices": [{ "storeId": "store-superu", "history": [{ "price": 1.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.78, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-auchan", "history": [{ "price": 1.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.70, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "sliced-bread-whole-wheat", "name": "Цельнозерновой хлеб (нарезка)", "categoryId": "bakery", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.90, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.85, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.65, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.60, "date": "2024-06-26T10:00:00.000Z" }, { "price": 1.55, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "tortillas", "name": "Тортильи", "categoryId": "bakery", "variants": [{ "id": "8pcs", "weight": 8, "unit": "pcs", "prices": [{ "storeId": "store-leclerc", "history": [{ "price": 2.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.05, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-intermarche", "history": [{ "price": 2.00, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.95, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "spaghetti", "name": "Спагетти", "categoryId": "pantry", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.18, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.95, "date": "2024-06-26T10:00:00.000Z" }] }] }, { "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 2.00, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.95, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.85, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.80, "date": "2024-06-26T10:00:00.000Z" }, { "price": 1.75, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "rice", "name": "Рис", "categoryId": "pantry", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 2.30, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.95, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "canned-tomatoes", "name": "Консервированные помидоры", "categoryId": "pantry", "variants": [{ "id": "400g", "weight": 400, "unit": "g", "prices": [{ "storeId": "store-casino", "history": [{ "price": 0.90, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.88, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.70, "date": "2024-06-26T10:00:00.000Z" }, { "price": 0.69, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "onions", "name": "Лук", "categoryId": "vegetables", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.40, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.35, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.25, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.20, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "garlic", "name": "Чеснок", "categoryId": "vegetables", "variants": [{ "id": "3pcs", "weight": 3, "unit": "pcs", "prices": [{ "storeId": "store-franprix", "history": [{ "price": 1.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.05, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-carrefour", "history": [{ "price": 0.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.95, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "pineapple", "name": "Ананас", "categoryId": "fruits", "variants": [{ "id": "1pc", "weight": 1, "unit": "pcs", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 2.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.60, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 2.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.10, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.00, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "soy-sauce", "name": "Соевый соус", "categoryId": "pantry", "variants": [{ "id": "150ml", "weight": 150, "unit": "ml", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.75, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-leclerc", "history": [{ "price": 1.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.70, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "brown-sugar", "name": "Коричневый сахар", "categoryId": "pantry", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-superu", "history": [{ "price": 1.60, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.55, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.45, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.40, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "peanut-butter", "name": "Арахисовое масло", "categoryId": "pantry", "variants": [{ "id": "350g", "weight": 350, "unit": "g", "prices": [{ "storeId": "store-monoprix", "history": [{ "price": 3.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.00, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-carrefour", "history": [{ "price": 2.90, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.85, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.80, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "limes", "name": "Лаймы", "categoryId": "fruits", "variants": [{ "id": "5pcs", "weight": 5, "unit": "pcs", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.10, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-franprix", "history": [{ "price": 2.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "black-pepper", "name": "Черный перец", "categoryId": "pantry", "variants": [{ "id": "50g", "weight": 50, "unit": "g", "prices": [{ "storeId": "store-intermarche", "history": [{ "price": 2.30, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-casino", "history": [{ "price": 2.45, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.40, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.35, "date": "2024-05-26T10:00:00.000Z" }] }] }] }
+  ],
+  "defaultRecipes": [
+    {
+      "id": "spaghetti-carbonara",
+      "name": "Спагетти Карбонара",
+      "ingredients": [
+        { "productId": "spaghetti", "quantity": 500, "unit": "g" },
+        { "productId": "eggs", "quantity": 4, "unit": "pcs" },
+        { "productId": "parmesan-cheese", "quantity": 100, "unit": "g" },
+        { "productId": "bacon", "quantity": 150, "unit": "g" },
+        { "productId": "black-pepper", "quantity": 5, "unit": "g" }
+      ]
+    },
+    {
+      "id": "tacos-al-pastor",
+      "name": "Такос аль Пастор",
+      "ingredients": [
+        { "productId": "pork-chops", "quantity": 500, "unit": "g" },
+        { "productId": "pineapple", "quantity": 1, "unit": "pcs" },
+        { "productId": "onions", "quantity": 1, "unit": "pcs" },
+        { "productId": "garlic", "quantity": 2, "unit": "pcs" },
+        { "productId": "tortillas", "quantity": 8, "unit": "pcs" }
+      ]
+    },
+    {
+      "id": "chicken-teriyaki",
+      "name": "Курица Терияки",
+      "ingredients": [
+        { "productId": "chicken-breast", "quantity": 500, "unit": "g" },
+        { "productId": "soy-sauce", "quantity": 100, "unit": "ml" },
+        { "productId": "brown-sugar", "quantity": 50, "unit": "g" },
+        { "productId": "rice", "quantity": 300, "unit": "g" }
+      ]
+    },
+    {
+      "id": "chicken-tikka-masala",
+      "name": "Курица Тикка Масала",
+      "ingredients": [
+        { "productId": "chicken-breast", "quantity": 600, "unit": "g" },
+        { "productId": "yogurt", "quantity": 150, "unit": "g" },
+        { "productId": "canned-tomatoes", "quantity": 400, "unit": "g" },
+        { "productId": "onions", "quantity": 1, "unit": "pcs" },
+        { "productId": "garlic", "quantity": 3, "unit": "pcs" },
+        { "productId": "heavy-cream", "quantity": 100, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "pad-thai",
+      "name": "Пад Тай",
+      "ingredients": [
+        { "productId": "spaghetti", "quantity": 250, "unit": "g" },
+        { "productId": "shrimp", "quantity": 200, "unit": "g" },
+        { "productId": "eggs", "quantity": 2, "unit": "pcs" },
+        { "productId": "peanut-butter", "quantity": 50, "unit": "g" },
+        { "productId": "limes", "quantity": 2, "unit": "pcs" }
+      ]
+    }
+  ]
+}

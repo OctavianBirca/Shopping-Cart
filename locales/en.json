@@ -1,0 +1,248 @@
+{
+  "header": {
+    "title": "Shopping Optimizer",
+    "searchPlaceholder": "Search products...",
+    "searchRecipesPlaceholder": "Search recipes by name or ingredient..."
+  },
+  "nav": {
+    "products": "Products",
+    "stores": "Stores",
+    "recipes": "Recipes",
+    "list": "List",
+    "suggest": "Suggest"
+  },
+  "product": {
+    "inList": "In List",
+    "addToList": "Add to List",
+    "addPrice": "Add Price",
+    "edit": "Edit",
+    "delete": "Delete",
+    "noBarcode": "No barcode",
+    "priceHistory": "Price History",
+    "unknownStore": "Unknown Store",
+    "noDataForChart": "Not enough data for a price trend chart.",
+    "noProducts": "No products added yet. Click the '+' button to add one!",
+    "itemCount": "{count} items",
+    "noProductsInCategory": "No products in this category yet.",
+    "cheapest": "Cheapest",
+    "noPriceAvailable": "No price",
+    "variants": "Variants",
+    "noPriceDataForVariant": "No price data for this variant yet.",
+    "unit_pc": "pc",
+    "atStore": "{storeName}"
+  },
+  "store": {
+    "noStores": "No stores added yet.",
+    "defaultStoresNote": "Note: Default stores are added without logos."
+  },
+  "recipe": {
+    "ingredients": "ingredients",
+    "viewInstructions": "View Instructions",
+    "cookThis": "Cook This",
+    "noRecipes": "No recipes added yet. Click the '+' button to add one!",
+    "noResults": "No recipes found matching your search."
+  },
+  "list": {
+    "title": "My Shopping List",
+    "empty": "Your shopping list is empty. Add products from the Products tab or cook a recipe.",
+    "quantityNeeded": "Needed",
+    "breakdownTitle": "Breakdown",
+    "estimatedTotal": "Estimated Total"
+  },
+  "suggest": {
+    "button": "Optimize My Shopping!",
+    "thinking": "Thinking...",
+    "analyzing": "Analyzing prices...",
+    "planTitle": "Shopping Plan",
+    "totalCost": "Total Estimated Cost:",
+    "storeTotal": "Store Total:",
+    "error": {
+      "emptyList": "Your shopping list is empty.",
+      "generic": "Failed to get suggestions. Please try again."
+    }
+  },
+  "alert": {
+    "recipeAdded": "'{recipeName}' ingredients added to your shopping list!",
+    "barcodeNotFound": "Could not read barcode from image.",
+    "barcodeError": "An error occurred while scanning the barcode.",
+    "recipeFormError": "Please provide a recipe name and add at least one ingredient.",
+    "productFormError": "Please provide a product name, category, and ensure all variants have a weight greater than 0.",
+    "confirmDeleteProduct": "Are you sure you want to delete '{productName}'? This will also remove it from any recipes and your shopping list.",
+    "confirmDeleteCategory": "Are you sure you want to delete the '{categoryName}' category? This will delete all {count} products within it."
+  },
+  "common": {
+    "cancel": "Cancel",
+    "save": "Save",
+    "saveChanges": "Save Changes",
+    "add": "Add",
+    "ok": "OK",
+    "close": "Close",
+    "edit": "Edit",
+    "delete": "Delete",
+    "remove": "Remove",
+    "settings": "Settings"
+  },
+  "storeModal": {
+    "title": {
+      "add": "Add New Store",
+      "edit": "Edit Store"
+    },
+    "namePlaceholder": "Store Name",
+    "noLogo": "No Logo",
+    "addLogo": "Add Logo",
+    "changeLogo": "Change Logo"
+  },
+  "productModal": {
+    "title": {
+      "add": "Add New Product",
+      "edit": "Edit Product"
+    },
+    "namePlaceholder": "Product Name",
+    "categoryPlaceholder": "-- Select a Category --",
+    "barcodePlaceholder": "Barcode (optional)",
+    "takePhoto": "Take Photo",
+    "changePhoto": "Change Photo",
+    "variantsTitle": "Variants / Sizes",
+    "addVariant": "+ Add Variant",
+    "weightPlaceholder": "Weight / Volume"
+  },
+  "priceModal": {
+    "title": "Add Price for {productName}",
+    "pricePlaceholder": "Price",
+    "noStoresTitle": "No Stores Found",
+    "noStoresBody": "You need to add a store first before you can add a price."
+  },
+  "productDetailModal": {
+    "title": "Product Details"
+  },
+  "recipeModal": {
+    "title": {
+      "add": "Add New Recipe",
+      "edit": "Edit Recipe"
+    },
+    "namePlaceholder": "Recipe Name",
+    "linkPlaceholder": "Link to instructions (optional)",
+    "notesPlaceholder": "Notes (optional)",
+    "ingredientsTitle": "Ingredients",
+    "addIngredientPlaceholder": "-- Add an ingredient --",
+    "allProductsAdded": "All available products have been added.",
+    "noProducts": "Add some products first to create a recipe.",
+    "addPhoto": "Add Photo",
+    "changePhoto": "Change Photo",
+    "noImage": "No Image"
+  },
+  "settingsModal": {
+    "title": "Settings",
+    "language": "Language",
+    "currency": "Currency"
+  },
+  "categoryModal": {
+    "title": {
+      "add": "Add New Category",
+      "edit": "Category Settings"
+    },
+    "nameLabel": "Category Name",
+    "colorLabel": "Category Color",
+    "iconLabel": "Icon",
+    "deleteButton": "Delete Category"
+  },
+  "category": {
+    "fruits": "Fruits",
+    "vegetables": "Vegetables",
+    "meat": "Meat & Poultry",
+    "dairy": "Dairy & Eggs",
+    "frozen": "Frozen Foods",
+    "bakery": "Bakery & Bread",
+    "pantry": "Pantry Staples",
+    "drinks": "Drinks",
+    "other": "Other",
+    "add_new": "Add New"
+  },
+  "defaultProducts": [
+    { "id": "apples", "name": "Apples", "categoryId": "fruits", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 2.49, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.45, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.39, "date": "2024-05-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 2.29, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "bananas", "name": "Bananas", "categoryId": "fruits", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 1.59, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.65, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.45, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.49, "date": "2024-06-26T10:00:00.000Z" }, { "price": 1.52, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "carrots", "name": "Carrots", "categoryId": "vegetables", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-leclerc", "history": [{ "price": 1.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.15, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.95, "date": "2024-06-26T10:00:00.000Z" }, { "price": 0.99, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "chicken-breast", "name": "Chicken Breast", "categoryId": "meat", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 5.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 5.40, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-auchan", "history": [{ "price": 5.25, "date": "2024-07-26T10:00:00.000Z" }, { "price": 5.30, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 4.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.95, "date": "2024-06-26T10:00:00.000Z" }, { "price": 4.89, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "ground-beef", "name": "Ground Beef", "categoryId": "meat", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 4.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.75, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-leclerc", "history": [{ "price": 4.65, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.60, "date": "2024-06-26T10:00:00.000Z" }, { "price": 4.50, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "pork-chops", "name": "Pork Chops", "categoryId": "meat", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 4.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.10, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 3.95, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.99, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "bacon", "name": "Bacon", "categoryId": "meat", "variants": [{ "id": "200g", "weight": 200, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 2.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.95, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-monoprix", "history": [{ "price": 3.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.45, "date": "2024-06-26T10:00:00.000Z" }, { "price": 3.39, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "salmon-fillet", "name": "Salmon Fillet", "categoryId": "meat", "variants": [{ "id": "250g", "weight": 250, "unit": "g", "prices": [{ "storeId": "store-superu", "history": [{ "price": 6.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 6.25, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-picard", "history": [{ "price": 6.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 6.70, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "shrimp", "name": "Shrimp", "categoryId": "meat", "variants": [{ "id": "200g", "weight": 200, "unit": "g", "prices": [{ "storeId": "store-casino", "history": [{ "price": 4.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.60, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-picard", "history": [{ "price": 4.25, "date": "2024-07-26T10:00:00.000Z" }, { "price": 4.15, "date": "2024-06-26T10:00:00.000Z" }, { "price": 4.05, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "milk", "name": "Milk", "categoryId": "dairy", "variants": [{ "id": "1l", "weight": 1, "unit": "l", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.08, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.95, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.92, "date": "2024-06-26T10:00:00.000Z" }, { "price": 0.89, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "eggs", "name": "Eggs", "categoryId": "dairy", "variants": [{ "id": "12pcs", "weight": 12, "unit": "pcs", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 2.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.75, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-leclerc", "history": [{ "price": 2.65, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.60, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "cheddar-cheese", "name": "Cheddar Cheese", "categoryId": "dairy", "variants": [{ "id": "250g", "weight": 250, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 3.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.15, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-monoprix", "history": [{ "price": 3.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.40, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "parmesan-cheese", "name": "Parmesan Cheese", "categoryId": "dairy", "variants": [{ "id": "100g", "weight": 100, "unit": "g", "prices": [{ "storeId": "store-intermarche", "history": [{ "price": 2.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.45, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-casino", "history": [{ "price": 2.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.70, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.65, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "yogurt", "name": "Yogurt", "categoryId": "dairy", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.45, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.30, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.25, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "heavy-cream", "name": "Heavy Cream", "categoryId": "dairy", "variants": [{ "id": "250ml", "weight": 250, "unit": "ml", "prices": [{ "storeId": "store-superu", "history": [{ "price": 1.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.78, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-auchan", "history": [{ "price": 1.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.70, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "sliced-bread-whole-wheat", "name": "Sliced Bread (Whole Wheat)", "categoryId": "bakery", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.90, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.85, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.65, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.60, "date": "2024-06-26T10:00:00.000Z" }, { "price": 1.55, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "tortillas", "name": "Tortillas", "categoryId": "bakery", "variants": [{ "id": "8pcs", "weight": 8, "unit": "pcs", "prices": [{ "storeId": "store-leclerc", "history": [{ "price": 2.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.05, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-intermarche", "history": [{ "price": 2.00, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.95, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "spaghetti", "name": "Spaghetti", "categoryId": "pantry", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.18, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.95, "date": "2024-06-26T10:00:00.000Z" }] }] }, { "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 2.00, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.95, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.85, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.80, "date": "2024-06-26T10:00:00.000Z" }, { "price": 1.75, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "rice", "name": "Rice", "categoryId": "pantry", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 2.30, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.95, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "canned-tomatoes", "name": "Canned Tomatoes", "categoryId": "pantry", "variants": [{ "id": "400g", "weight": 400, "unit": "g", "prices": [{ "storeId": "store-casino", "history": [{ "price": 0.90, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.88, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 0.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.70, "date": "2024-06-26T10:00:00.000Z" }, { "price": 0.69, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "onions", "name": "Onions", "categoryId": "vegetables", "variants": [{ "id": "1kg", "weight": 1, "unit": "kg", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.40, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.35, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.25, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.20, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "garlic", "name": "Garlic", "categoryId": "vegetables", "variants": [{ "id": "3pcs", "weight": 3, "unit": "pcs", "prices": [{ "storeId": "store-franprix", "history": [{ "price": 1.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.05, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-carrefour", "history": [{ "price": 0.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 0.95, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "pineapple", "name": "Pineapple", "categoryId": "fruits", "variants": [{ "id": "1pc", "weight": 1, "unit": "pcs", "prices": [{ "storeId": "store-auchan", "history": [{ "price": 2.50, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.60, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 2.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.10, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.00, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "soy-sauce", "name": "Soy Sauce", "categoryId": "pantry", "variants": [{ "id": "150ml", "weight": 150, "unit": "ml", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.80, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.75, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-leclerc", "history": [{ "price": 1.75, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.70, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "brown-sugar", "name": "Brown Sugar", "categoryId": "pantry", "variants": [{ "id": "500g", "weight": 500, "unit": "g", "prices": [{ "storeId": "store-superu", "history": [{ "price": 1.60, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.55, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-lidl", "history": [{ "price": 1.45, "date": "2024-07-26T10:00:00.000Z" }, { "price": 1.40, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "peanut-butter", "name": "Peanut Butter", "categoryId": "pantry", "variants": [{ "id": "350g", "weight": 350, "unit": "g", "prices": [{ "storeId": "store-monoprix", "history": [{ "price": 3.10, "date": "2024-07-26T10:00:00.000Z" }, { "price": 3.00, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-carrefour", "history": [{ "price": 2.90, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.85, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.80, "date": "2024-05-26T10:00:00.000Z" }] }] }] },
+    { "id": "limes", "name": "Limes", "categoryId": "fruits", "variants": [{ "id": "5pcs", "weight": 5, "unit": "pcs", "prices": [{ "storeId": "store-carrefour", "history": [{ "price": 1.99, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.10, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-franprix", "history": [{ "price": 2.20, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }] }] },
+    { "id": "black-pepper", "name": "Black Pepper", "categoryId": "pantry", "variants": [{ "id": "50g", "weight": 50, "unit": "g", "prices": [{ "storeId": "store-intermarche", "history": [{ "price": 2.30, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.25, "date": "2024-06-26T10:00:00.000Z" }] }, { "storeId": "store-casino", "history": [{ "price": 2.45, "date": "2024-07-26T10:00:00.000Z" }, { "price": 2.40, "date": "2024-06-26T10:00:00.000Z" }, { "price": 2.35, "date": "2024-05-26T10:00:00.000Z" }] }] }] }
+  ],
+  "defaultRecipes": [
+    {
+      "id": "spaghetti-carbonara",
+      "name": "Spaghetti Carbonara",
+      "ingredients": [
+        { "productId": "spaghetti", "quantity": 500, "unit": "g" },
+        { "productId": "eggs", "quantity": 4, "unit": "pcs" },
+        { "productId": "parmesan-cheese", "quantity": 100, "unit": "g" },
+        { "productId": "bacon", "quantity": 150, "unit": "g" },
+        { "productId": "black-pepper", "quantity": 5, "unit": "g" }
+      ]
+    },
+    {
+      "id": "tacos-al-pastor",
+      "name": "Tacos al Pastor",
+      "ingredients": [
+        { "productId": "pork-chops", "quantity": 500, "unit": "g" },
+        { "productId": "pineapple", "quantity": 1, "unit": "pcs" },
+        { "productId": "onions", "quantity": 1, "unit": "pcs" },
+        { "productId": "garlic", "quantity": 2, "unit": "pcs" },
+        { "productId": "tortillas", "quantity": 8, "unit": "pcs" }
+      ]
+    },
+    {
+      "id": "chicken-teriyaki",
+      "name": "Chicken Teriyaki",
+      "ingredients": [
+        { "productId": "chicken-breast", "quantity": 500, "unit": "g" },
+        { "productId": "soy-sauce", "quantity": 100, "unit": "ml" },
+        { "productId": "brown-sugar", "quantity": 50, "unit": "g" },
+        { "productId": "rice", "quantity": 300, "unit": "g" }
+      ]
+    },
+    {
+      "id": "chicken-tikka-masala",
+      "name": "Chicken Tikka Masala",
+      "ingredients": [
+        { "productId": "chicken-breast", "quantity": 600, "unit": "g" },
+        { "productId": "yogurt", "quantity": 150, "unit": "g" },
+        { "productId": "canned-tomatoes", "quantity": 400, "unit": "g" },
+        { "productId": "onions", "quantity": 1, "unit": "pcs" },
+        { "productId": "garlic", "quantity": 3, "unit": "pcs" },
+        { "productId": "heavy-cream", "quantity": 100, "unit": "ml" }
+      ]
+    },
+    {
+      "id": "pad-thai",
+      "name": "Pad Thai",
+      "ingredients": [
+        { "productId": "spaghetti", "quantity": 250, "unit": "g" },
+        { "productId": "shrimp", "quantity": 200, "unit": "g" },
+        { "productId": "eggs", "quantity": 2, "unit": "pcs" },
+        { "productId": "peanut-butter", "quantity": 50, "unit": "g" },
+        { "productId": "limes", "quantity": 2, "unit": "pcs" }
+      ]
+    }
+  ]
+}
